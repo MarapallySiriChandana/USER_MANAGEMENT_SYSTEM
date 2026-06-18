@@ -1,16 +1,96 @@
-# React + Vite
+User Management Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Overview
 
-Currently, two official plugins are available:
+A Full Stack User Management System built using React, Node.js, Express.js, and MySQL.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application allows users to perform complete CRUD operations (Create, Read, Update, Delete) through a modern dashboard interface. User information is stored permanently in a MySQL database and displayed dynamically on the frontend.
 
-## React Compiler
+Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Add New Users
+* View All Users
+* Update Existing Users
+* Delete Users
+* Responsive Dashboard UI
+* Real-Time Data Updates
 
-## Expanding the ESLint configuration
+Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Frontend
+
+* React
+* JavaScript
+* Axios
+* CSS
+
+Backend
+
+* Node.js
+* Express.js
+
+Database
+
+* MySQL
+* SQL
+
+Project Architecture
+
+React Frontend
+
+↓
+
+Express REST API
+
+↓
+
+MySQL Database
+
+CRUD Operations
+
+Create User
+
+Add a new user through the dashboard form.
+
+Read Users
+
+Display all users stored in the database.
+
+Update User
+
+Modify existing user details.
+
+Delete User
+
+Remove users from the database.
+
+Installation
+
+1. Install dependencies
+
+npm install
+
+2. Start the frontend
+
+npm run dev
+
+3. Start the backend server
+
+node server.js
+
+4. Ensure MySQL is running and connected.
+
+Concepts Learned
+
+* React State Management
+* REST APIs
+* CRUD Operations
+* Axios Requests
+* Express.js
+* MySQL Integration
+* Full Stack Development
+* Database Connectivity
+
+Author
+
+Marapally Siri Chandana
